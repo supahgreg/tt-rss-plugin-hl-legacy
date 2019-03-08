@@ -1,1 +1,1 @@
-Clone to ``plugins.local/hl\_legacy``
+Clone to ``plugins.local/hl_legacy``
