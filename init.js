@@ -15,7 +15,7 @@ require(['dojo/_base/kernel', 'dojo/ready'], function  (dojo, ready) {
 					Article.setActive(id);
 
 					if (!App.getInitParam("cdm_expanded"))
-						Article.cdmScrollToId(id);
+						Article.cdmMoveToId(id);
 				} else if (in_body) {
 					Headlines.toggleUnread(id, 0);
 				}
